@@ -7,6 +7,8 @@ Welcome to the keras_examples wiki!
 ## Speech Synthesis
 
 - Statistical parametric speech synthesis using deep neural networks
+- Directory modeling speech waveforms by neural networks for statistical parametric speech synthesis
+- WaveNet: a generative model for raw audio
 
 ## Natural Language
 
