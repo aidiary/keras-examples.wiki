@@ -13,6 +13,7 @@ Welcome to the keras_examples wiki!
 ## Natural Language
 
 - Recurrent neural network based language model
+- A neural conversational model
 
 ## Image
 
