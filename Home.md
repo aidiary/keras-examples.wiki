@@ -24,6 +24,6 @@ Welcome to the keras_examples wiki!
 ## Image
 
 - ImageNet classification with deep convolutional neural networks
-- Generative adversarial nets
+- Generative Adversarial Networks
 
 ## Reinforcement Learning
