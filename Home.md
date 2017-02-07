@@ -13,8 +13,13 @@ Welcome to the keras_examples wiki!
 ## Natural Language
 
 - Recurrent neural network based language model
+
+### Chatbot
+
 - Sequence to sequence learning with neural networks
 - A neural conversational model
+- A neural network approach to context-sensitive generation of conversational responses
+- Neural responding machine for short-text conversation
 
 ## Image
 
